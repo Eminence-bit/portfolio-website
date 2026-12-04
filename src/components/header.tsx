@@ -1,7 +1,6 @@
 "use client"
 
 import { useState, useEffect } from "react"
-import { Link } from "react-router-dom"
 import { ModeToggle } from "./mode-toggle"
 import { Menu, X, ArrowRight } from "lucide-react"
 import { Button } from "./ui/button"
@@ -211,12 +210,7 @@ export function HeroSection() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.4 }}
         >
-          <Button size="lg" className="rounded-full text-lg px-8 h-12 shadow-lg hover:shadow-primary/25 transition-all duration-300" asChild>
-            <Link to="/projects/akgc">
-              View Flagship Project
-            </Link>
-          </Button>
-          <Button size="lg" variant="outline" className="rounded-full text-lg px-8 h-12 border-primary/20 hover:bg-primary/5 hover:border-primary/50" onClick={() => document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' })}>
+          <Button size="lg" className="rounded-full text-lg px-8 h-12 shadow-lg hover:shadow-primary/25 transition-all duration-300" onClick={() => document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' })}>
             Explore Portfolio
           </Button>
         </motion.div>

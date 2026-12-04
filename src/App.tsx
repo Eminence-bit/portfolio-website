@@ -10,7 +10,6 @@ import PositionsSection from "./components/positions-section"
 import ContactSection from "./components/contact-section"
 import Footer from "./components/footer"
 import AnimatedBackground from "./components/animated-background"
-import AKGCDeepDive from "./pages/akgc-deep-dive"
 import NotFound from "./pages/not-found"
 
 function HomePage() {
@@ -40,7 +39,6 @@ function App() {
       <main className="min-h-screen bg-transparent relative overflow-x-hidden selection:bg-primary/20">
         <Routes>
           <Route path="/" element={<HomePage />} />
-          <Route path="/projects/akgc" element={<AKGCDeepDive />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>

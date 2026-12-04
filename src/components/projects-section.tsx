@@ -1,11 +1,10 @@
 "use client"
 
 import { useRef } from "react"
-import { Link } from "react-router-dom"
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "./ui/card"
+import { Card } from "./ui/card"
 import { Badge } from "./ui/badge"
 import { motion, useInView } from "framer-motion"
-import { Github, ExternalLink, ArrowRight } from "lucide-react"
+import { Github, ExternalLink } from "lucide-react"
 import { Button } from "./ui/button"
 
 export default function ProjectsSection() {
@@ -13,17 +12,6 @@ export default function ProjectsSection() {
   const isInView = useInView(ref, { once: true, amount: 0.2 })
 
   const projects = [
-    {
-      title: "Adaptive Knowledge-Guided Correction",
-      description:
-        "A production-oriented framework for detecting and correcting hallucinations in Large Language Models. Demonstrates research-to-production ML systems with robust evaluation methodology.",
-      tags: ["Python", "DistilBERT", "Knowledge Graphs", "FastAPI", "Docker", "PyTorch"],
-      github: "https://github.com/Eminence-bit/Adaptive-Knowledge-Guided-Correction_",
-      demo: "https://github.com/Eminence-bit/Adaptive-Knowledge-Guided-Correction_",
-      status: "Flagship Project",
-      date: "2025",
-      flagship: true,
-    },
     {
       title: "Rockfall Prediction Model",
       description:
@@ -83,9 +71,7 @@ export default function ProjectsSection() {
           {projects.map((project, index) => (
             <motion.div key={index} variants={itemVariants}>
               <Card
-                className={`overflow-hidden transition-all duration-300 ${project.flagship
-                  ? 'border-primary/20 bg-gradient-to-br from-primary/5 via-background to-background shadow-xl'
-                  : 'bg-card/50 hover:bg-card/80'} card-glow`}
+                className="overflow-hidden transition-all duration-300 bg-card/50 hover:bg-card/80 card-glow"
               >
                 <div className="flex flex-col md:flex-row h-full">
                   <div className="flex-1 p-6 md:p-8 flex flex-col justify-between">
@@ -95,11 +81,6 @@ export default function ProjectsSection() {
                           <h3 className="text-2xl font-heading font-semibold group-hover:text-primary transition-colors">
                             {project.title}
                           </h3>
-                          {project.flagship && (
-                            <Badge variant="default" className="bg-primary/20 text-primary border-primary/20 hover:bg-primary/30">
-                              Flagship
-                            </Badge>
-                          )}
                         </div>
                         <span className="text-sm text-muted-foreground hidden sm:inline-block">{project.date}</span>
                       </div>
@@ -128,13 +109,6 @@ export default function ProjectsSection() {
                           <ExternalLink className="w-4 h-4" /> Demo
                         </a>
                       </Button>
-                      {project.flagship && (
-                        <Button size="sm" className="ml-auto gap-2 rounded-full shadow-lg hover:shadow-primary/25" asChild>
-                          <Link to="/projects/akgc">
-                            Case Study <ArrowRight className="w-4 h-4" />
-                          </Link>
-                        </Button>
-                      )}
                     </div>
                   </div>
                 </div>

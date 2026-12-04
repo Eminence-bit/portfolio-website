@@ -13,7 +13,7 @@ export default function PhilosophySection() {
     {
       icon: <Brain className="h-6 w-6 text-primary" />,
       title: "Research-Driven Decisions",
-      description: "Demonstrated through AKGC's knowledge-guided correction pipeline and algorithmic approach to hallucination detection.",
+      description: "Compare approaches and test assumptions before choosing an architecture.",
     },
     {
       icon: <Zap className="h-6 w-6 text-primary" />,
