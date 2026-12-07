@@ -14,9 +14,9 @@ export default function PositionsSection() {
     {
       title: "Backend Developer Intern",
       organization: "Springer Capital",
-      period: "Dec 2024 - Present",
+      period: "Dec 2025 - Mar 2026",
       description:
-        "Remote backend development internship at Springer Capital, a real estate investment and advisory group with global operations in Hong Kong, China, and North America. Contributing to backend systems and infrastructure for real estate investment platforms and advisory services.",
+        "Remote backend development internship at Springer Capital, a real estate investment and advisory group with global operations in Hong Kong, China, and North America. Contributed to backend systems and infrastructure for real estate investment platforms and advisory services.",
       skills: ["Backend Development", "Real Estate Technology", "Investment Platforms", "Remote Work"],
     },
     {
