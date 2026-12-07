@@ -8,7 +8,7 @@ export default function Footer() {
     { icon: <Github className="h-5 w-5" />, href: "https://github.com/Eminence-bit", label: "GitHub" },
     {
       icon: <Linkedin className="h-5 w-5" />,
-      href: "https://www.linkedin.com/in/prajyoth-gandam-0b9a50323",
+      href: "https://www.linkedin.com/in/prajyoth-gandam-86005a395/",
       label: "LinkedIn",
     },
     { icon: <Mail className="h-5 w-5" />, href: "mailto:mrhunternani22@gmail.com", label: "Email" },
