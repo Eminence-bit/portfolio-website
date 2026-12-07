@@ -13,6 +13,16 @@ export default function ProjectsSection() {
 
   const projects = [
     {
+      title: "Realtime Incident Hub",
+      description:
+        "A local incident-tracking demo with role-based access. A responder can report an incident and a viewer sees it appear without refreshing.",
+      tags: ["TypeScript", "Node.js", "Express", "Socket.IO", "Prisma", "SQLite"],
+      github: "https://github.com/Eminence-bit/realtime-incident-hub",
+      demo: "https://github.com/Eminence-bit/realtime-incident-hub#try-a-live-update",
+      demoLabel: "Run locally",
+      date: "2026",
+    },
+    {
       title: "Rockfall Prediction Model",
       description:
         "Comprehensive machine learning system for predicting rockfall risks in open-pit mines using multi-modal data analysis and computer vision.",
@@ -106,7 +116,7 @@ export default function ProjectsSection() {
                       </Button>
                       <Button variant="ghost" size="sm" className="gap-2 hover:bg-primary/10 hover:text-primary" asChild>
                         <a href={project.demo} target="_blank" rel="noopener noreferrer">
-                          <ExternalLink className="w-4 h-4" /> Demo
+                          <ExternalLink className="w-4 h-4" /> {project.demoLabel ?? "Demo"}
                         </a>
                       </Button>
                     </div>
